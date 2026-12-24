@@ -1,16 +1,13 @@
-## Hi there 👋
+# Howdy, I'm Chelsea-Ryan-980 ⚡
 
-<!--
-**Chelsea-Ryan-980/Chelsea-Ryan-980** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer. Probably reading docs.
 
-Here are some ideas to get you started:
+Backend engineer | JavaScript. Learning in public. 🧪
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Fun fact:** My editor config is older than some of my repos.
+
+**Curious about:** distributed systems and web performance
+
+**Toolbox:** Go, Python & SQL, Rust, Scala, TypeScript & React, Lua
+
+**Right now:** Building a tiny web service; Learning Rust and Dart; Exploring automation.
